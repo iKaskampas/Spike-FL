@@ -1,0 +1,41 @@
+# Spike-FL conda environment (Python 3.10). Create it with:  conda env create -f environment.yml
+name: spikefl
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  # PyTorch (conda selects the CUDA build when an NVIDIA GPU is present)
+  - pytorch=2.6.0
+  - torchvision=0.21.0
+  - numpy=1.26.4
+  - nomkl
+  - _openmp_mutex=4.5=*_gnu
+  - scipy=1.15.2
+  - h5py=3.12.1
+  # SNN frameworks
+  - snntorch=0.9.4
+  - lava-dl=0.6.0
+  - lava=0.10.0
+  - sinabs=3.1.2
+  - brian2=2.6.0
+  - cython=3.2.4
+  - nir=1.0.7
+  - nirtorch=2.0.5
+  # datasets and utilities
+  - tonic=1.6.0
+  - pytables=3.10.1
+  - progressbar2=4.5.0
+  - matplotlib-base=3.10.8
+  # compilers: Lava-DL compiles its CUDA kernels at the first GPU run
+  - cuda-version=12.8
+  - cuda-nvcc=12.8
+  - cuda-cudart-dev=12.8
+  - gxx_linux-64=12
+  - ninja
+  - setuptools=80.9.0
+variables:
+  # OpenCV (imported by Lava-DL) must not switch OpenMP to dynamic thread counts:
+  # PyTorch can then stop in the backward pass when it trains on the CPU
+  OPENCV_FOR_OPENMP_DYNAMIC_DISABLE: 1
