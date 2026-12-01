@@ -9,8 +9,8 @@
 class Config:
     def __init__(self):
         # basic FL (Section III-B)
-        self.num_clients = 100              # N
-        self.clients_per_round = 10         # P
+        self.num_clients = 10              # N
+        self.clients_per_round = 2         # P
         self.federated_rounds = 100        # R (R_g in hierarchical FL)
         self.local_epochs = 5              # E
 
@@ -22,7 +22,7 @@ class Config:
         # data
         self.timesteps = 16                # T (SHD uses 1000 unless --timesteps is given)
         self.batch_size = 32               # mini-batch size
-        self.iid = False                   # False: Dirichlet non-IID partitioning (Section III-A)
+        self.iid = True                   # False: Dirichlet non-IID partitioning (Section III-A)
         self.dirichlet_alpha = 0.5         # alpha of the Dirichlet distribution
         self.num_workers = 4
         self.data_path = "data/" # dataset directory
