@@ -356,11 +356,7 @@ To cite our work, please use the following citation:
 > I. Kaskampas, Z. Jouni, S. Raptis, I. Alouani and H.-G. Stratigopoulos, _"Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks,"_ 2026.
 
 ```bibtex
-@misc{kaskampas2026spikefl,
-      title={Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks},
-      author={Ioannis Kaskampas and Zalfa Jouni and Spyridon Raptis and Ihsen Alouani and Haralampos-G. Stratigopoulos},
-      year={2026},
-      howpublished={\url{https://github.com/iKaskampas/Spike-FL}},
+pending............
 }
 ```
 
