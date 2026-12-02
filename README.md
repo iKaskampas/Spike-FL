@@ -362,8 +362,6 @@ pending............
 
 ## Acknowledgments
 
-I thank my supervisor Haralampos-G. Stratigopoulos for his guidance and support throughout this work. I thank Zalfa Jouni for providing and training the STDP network for MNIST. I also thank Spyridon Raptis for providing the Lava/SLAYER network architectures for N-MNIST and SHD.
-
 This work was supported by the French National Research Agency (ANR) through the European CHIST-ERA program under the project TruBrain (Grant No ANR-23-CHR4-0004-01).
 
 ## License & Copyright
