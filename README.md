@@ -365,7 +365,7 @@ To cite our work, please use the following citation:
       primaryClass={cs.NE},
       url={https://arxiv.org/abs/2612.08151}, 
 }
-
+```
 ## Acknowledgments
 
 This work was supported by the French National Research Agency (ANR) through the European CHIST-ERA program under the project TruBrain (Grant No ANR-23-CHR4-0004-01).
