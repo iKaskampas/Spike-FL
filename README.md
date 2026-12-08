@@ -353,7 +353,7 @@ Generated at run time: `data/` (datasets), `cache/` (cached frames), `Trained/` 
 
 To cite our work, please use the following citation:
 
-> I. Kaskampas, Z. Jouni, S. Raptis, I. Alouani and H.-G. Stratigopoulos, _"Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks,"_ 2026.
+> I. Kaskampas, Z. Jouni, S. Raptis, I. Alouani and H.-G. Stratigopoulos, _"Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks,"_ arXiv:2612.08151, 2026. [https://arxiv.org/abs/2612.08151](https://arxiv.org/abs/2612.08151)
 
 ```bibtex
 @misc{kaskampas2026spikeflopensourcefederatedlearning,
