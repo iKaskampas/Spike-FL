@@ -6,7 +6,7 @@
 
 Spike-FL runs federated learning (FL) experiments with Spiking Neural Networks (SNNs) from a single command line. It covers basic, hierarchical, asynchronous, heterogeneous and vertical FL and their combinations, with clients trained by surrogate-gradient backpropagation in snnTorch or Lava/SLAYER, by ANN-to-SNN conversion (Sinabs or QCFS), or by STDP in Brian 2. Clients of different backends or training algorithms can take part in the same federation.
 
-Spike-FL is intended for research and education: it offers a single entry point for exploring SNN-based FL, an extensible code base for trying new FL methods, and pre-trained SNN models that serve as reference baselines for evaluating FL experiments. If you use Spike-FL in your work, please cite our paper (see Citation).
+Spike-FL is intended for research and education: it offers a single entry point for exploring SNN-based FL, an extensible code base for trying new FL methods, and pre-trained SNN models that serve as reference baselines for evaluating FL experiments. **If you use Spike-FL in your work, please cite our [paper](https://arxiv.org/abs/2612.08151) (see [Citation](#citation)).**
 
 ![Configuration options in Spike-FL](docs/configuration.png)
 
