@@ -187,13 +187,13 @@ All settings are given on the command line. The defaults are in `config.py`.
 |------|---------|---------|
 | `--dataset` | required | `nmnist`, `gesture`, `cifar10dvs`, `shd`, `mnist`, or a Python file with your own dataset |
 | `--model` | built-in | Model(s) by name, `file.py:Class` |
-| `--num_clients` | `100` | Number of clients N |
-| `--clients_per_round` | `10` | Clients selected per round P |
+| `--num_clients` | `10` | Number of clients N |
+| `--clients_per_round` | `2` | Clients selected per round P |
 | `--global_rounds` | `100` | Number of global rounds R |
 | `--local_epochs` | `5` | Local epochs per round E |
-| `--iid` / `--non_iid` | non-IID | Data partitioning |
+| `--iid` / `--non_iid` | IID | Data partitioning |
 | `--dirichlet_alpha` | `0.5` | Concentration of the Dirichlet distribution (non-IID) |
-| `--timesteps` | `16` | Number of timesteps T (SHD always uses 1000) |
+| `--timesteps` | `16` | Number of timesteps T. The built-in SHD model is tuned for 1000 |
 | `--batch_size` | `32` | Mini-batch size |
 | `--seed` | `42` | Random seed |
 | `--no_delta` | off | Clients send their model instead of the model update |
