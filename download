@@ -1,9 +1,0 @@
-# generated at run time
-data/
-cache/
-Trained/
-temp_valid_model.pt
-
-# Python
-__pycache__/
-*.pyc
