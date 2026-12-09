@@ -175,7 +175,7 @@ python main.py --dataset nmnist --hetero --model models.py:NMNIST_Hetero_Net,Sla
 python main.py --dataset my_data.py --model my_models.py:MyNet
 ```
 
-[USER_MODELS.md](USER_MODELS.md) explains what a model and a dataset file must provide. Three templates are included: `user_models_template.py`, `user_stdp_template.py` and `user_dataset_template.py`.
+[USER_MODELS.md](docs/USER_MODELS.md) explains what a model and a dataset file must provide. Three templates are included in the [templates](templates) folder: [`user_models_template.py`](templates/user_models_template.py), [`user_stdp_template.py`](templates/user_stdp_template.py) and [`user_dataset_template.py`](templates/user_dataset_template.py).
 
 ## Configuration
 
@@ -340,8 +340,8 @@ The SHD runs and the vertical FL runs with Lava/SLAYER clients were made with `-
 | `hasync_hetero.py` | hierarchical/asynchronous/heterogeneous FL |
 | `utils.py` | data partitioning, dataset wrappers, CSV output, communication and energy estimates |
 | `config.py` | default settings |
-| `user_models_template.py`, `user_stdp_template.py`, `user_dataset_template.py` | templates for your own models and dataset |
-| `USER_MODELS.md` | guide to `--model` and to your own dataset |
+| `templates/` | templates for your own models and dataset: [`user_models_template.py`](templates/user_models_template.py), [`user_stdp_template.py`](templates/user_stdp_template.py), [`user_dataset_template.py`](templates/user_dataset_template.py) |
+| [`docs/USER_MODELS.md`](docs/USER_MODELS.md) | guide to `--model` and to your own dataset |
 | `environment.yml` | conda environment with all libraries (see Installation) |
 | `docs/` | figure used in this README |
 
